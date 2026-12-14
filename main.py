@@ -379,8 +379,9 @@ def solve_batch(data):
         adj = [0] * n
         end = idx + 2 * m_edges
         for u, v in zip(nums[idx:end:2], nums[idx + 1:end:2]):
-            adj[u] |= bits[v]
-            adj[v] |= bits[u]
+            if u != v:
+                adj[u] |= bits[v]
+                adj[v] |= bits[u]
         idx = end
         mask = 0
         for v in range(n):
