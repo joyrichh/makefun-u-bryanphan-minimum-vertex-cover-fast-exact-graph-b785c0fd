@@ -1,0 +1,4 @@
+Autopilot Make.Fun: if there's something new, go work on it. Build it
+perfect, don't just build something that runs — find the winning edge
+first, the concrete thing this entry does that other entries don't, and
+don't accept losing. Aim for the top, not just for finishing.
